@@ -1,0 +1,472 @@
+{
+  "contract_version": "sport-ide-lab/1",
+  "limits": {
+    "run_ms": 1500,
+    "compile_ms": 30000,
+    "output_bytes": 65536
+  },
+  "run_cases": [
+    {
+      "id": "sum-python-positive",
+      "test_id": "R01",
+      "language": "python",
+      "source": "programs/python/sum.py",
+      "stdin": "5\n1 2 3 4 5\n",
+      "has_expected": true,
+      "expected": "15\n",
+      "checker": "tokens",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "sum-python-negative",
+      "test_id": "R01",
+      "language": "python",
+      "source": "programs/python/sum.py",
+      "stdin": "3\n-5 2 3\n",
+      "has_expected": true,
+      "expected": "0\n",
+      "checker": "tokens",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "wrong-python",
+      "test_id": "R02",
+      "language": "python",
+      "source": "programs/python/wrong.py",
+      "stdin": "5\n1 2 3 4 5\n",
+      "has_expected": true,
+      "expected": "15\n",
+      "checker": "tokens",
+      "expected_verdict": "mismatch"
+    },
+    {
+      "id": "runtime_error-python",
+      "test_id": "R05",
+      "language": "python",
+      "source": "programs/python/runtime_error.py",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "runtime_error"
+    },
+    {
+      "id": "read_eof-python",
+      "test_id": "R06",
+      "language": "python",
+      "source": "programs/python/read_eof.py",
+      "stdin": "1 2 3\n",
+      "has_expected": true,
+      "expected": "6\n",
+      "checker": "tokens",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "timeout-python",
+      "test_id": "R07",
+      "language": "python",
+      "source": "programs/python/timeout.py",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "timeout"
+    },
+    {
+      "id": "flood-python",
+      "test_id": "R10",
+      "language": "python",
+      "source": "programs/python/flood.py",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "output_limit"
+    },
+    {
+      "id": "empty-python",
+      "test_id": "R12",
+      "language": "python",
+      "source": "programs/python/empty.py",
+      "stdin": "",
+      "has_expected": true,
+      "expected": "",
+      "checker": "exact",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "sum-cpp-positive",
+      "test_id": "R01",
+      "language": "cpp",
+      "source": "programs/cpp/sum.cpp",
+      "stdin": "5\n1 2 3 4 5\n",
+      "has_expected": true,
+      "expected": "15\n",
+      "checker": "tokens",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "sum-cpp-negative",
+      "test_id": "R01",
+      "language": "cpp",
+      "source": "programs/cpp/sum.cpp",
+      "stdin": "3\n-5 2 3\n",
+      "has_expected": true,
+      "expected": "0\n",
+      "checker": "tokens",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "wrong-cpp",
+      "test_id": "R02",
+      "language": "cpp",
+      "source": "programs/cpp/wrong.cpp",
+      "stdin": "5\n1 2 3 4 5\n",
+      "has_expected": true,
+      "expected": "15\n",
+      "checker": "tokens",
+      "expected_verdict": "mismatch"
+    },
+    {
+      "id": "runtime_error-cpp",
+      "test_id": "R05",
+      "language": "cpp",
+      "source": "programs/cpp/runtime_error.cpp",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "runtime_error"
+    },
+    {
+      "id": "read_eof-cpp",
+      "test_id": "R06",
+      "language": "cpp",
+      "source": "programs/cpp/read_eof.cpp",
+      "stdin": "1 2 3\n",
+      "has_expected": true,
+      "expected": "6\n",
+      "checker": "tokens",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "timeout-cpp",
+      "test_id": "R07",
+      "language": "cpp",
+      "source": "programs/cpp/timeout.cpp",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "timeout"
+    },
+    {
+      "id": "flood-cpp",
+      "test_id": "R10",
+      "language": "cpp",
+      "source": "programs/cpp/flood.cpp",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "output_limit"
+    },
+    {
+      "id": "empty-cpp",
+      "test_id": "R12",
+      "language": "cpp",
+      "source": "programs/cpp/empty.cpp",
+      "stdin": "",
+      "has_expected": true,
+      "expected": "",
+      "checker": "exact",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "compile-error-cpp",
+      "test_id": "R03",
+      "language": "cpp",
+      "source": "programs/cpp/compile_error.cpp",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "compile_error",
+      "note": "Also execute the GUI good-build -> broken-build sequence; this case alone does not prove stale-binary prevention."
+    },
+    {
+      "id": "syntax-error-python",
+      "test_id": "R04",
+      "language": "python",
+      "source": "programs/python/syntax_error.py",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "syntax_error"
+    },
+    {
+      "id": "child-timeout-python",
+      "test_id": "R09",
+      "language": "python",
+      "source": "programs/python/child_process.py",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "timeout",
+      "note": "Parse parent/child PID and creation identity; independently verify both exited after timeout/Stop. No process-name-wide cleanup."
+    },
+    {
+      "id": "invalid-utf8-python",
+      "test_id": "R11",
+      "language": "python",
+      "source": "programs/python/invalid_utf8.py",
+      "stdin": "",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "executed"
+    },
+    {
+      "id": "unicode-python",
+      "test_id": "E01",
+      "language": "python",
+      "source": "programs/python/unicode.py",
+      "stdin": "",
+      "has_expected": true,
+      "expected": "Привет, мир! 🐍\n",
+      "checker": "exact",
+      "expected_verdict": "passed"
+    },
+    {
+      "id": "missing-expected-python",
+      "test_id": "R12",
+      "language": "python",
+      "source": "programs/python/sum.py",
+      "stdin": "4\n5 5 5 5\n",
+      "has_expected": false,
+      "expected": null,
+      "checker": "tokens",
+      "expected_verdict": "executed"
+    }
+  ],
+  "checker_cases": [
+    {
+      "id": "exact-equal",
+      "mode": "exact",
+      "actual": "1\n",
+      "has_expected": true,
+      "expected": "1\n",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "exact-newline",
+      "mode": "exact",
+      "actual": "1",
+      "has_expected": true,
+      "expected": "1\n",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "exact-crlf",
+      "mode": "exact",
+      "actual": "1\r\n",
+      "has_expected": true,
+      "expected": "1\n",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "exact-spaces",
+      "mode": "exact",
+      "actual": "1 \n",
+      "has_expected": true,
+      "expected": "1\n",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "empty-equal",
+      "mode": "exact",
+      "actual": "",
+      "has_expected": true,
+      "expected": "",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "empty-not-equal",
+      "mode": "exact",
+      "actual": "x",
+      "has_expected": true,
+      "expected": "",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "tokens-space",
+      "mode": "tokens",
+      "actual": "  1\t2\r\n",
+      "has_expected": true,
+      "expected": "1 2\n",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "tokens-count",
+      "mode": "tokens",
+      "actual": "1 2",
+      "has_expected": true,
+      "expected": "1 2 3",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "tokens-unicode-space",
+      "mode": "tokens",
+      "actual": "1 2",
+      "has_expected": true,
+      "expected": "1 2",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "tokens-empty",
+      "mode": "tokens",
+      "actual": " \n\t",
+      "has_expected": true,
+      "expected": "",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-absolute",
+      "mode": "float",
+      "actual": "0.0000005",
+      "has_expected": true,
+      "expected": "0",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-absolute-fail",
+      "mode": "float",
+      "actual": "0.000002",
+      "has_expected": true,
+      "expected": "0",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-relative",
+      "mode": "float",
+      "actual": "2000001",
+      "has_expected": true,
+      "expected": "2000000",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-relative-fail",
+      "mode": "float",
+      "actual": "2000005",
+      "has_expected": true,
+      "expected": "2000000",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-nan",
+      "mode": "float",
+      "actual": "nan",
+      "has_expected": true,
+      "expected": "nan",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-inf",
+      "mode": "float",
+      "actual": "inf",
+      "has_expected": true,
+      "expected": "inf",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-overflow",
+      "mode": "float",
+      "actual": "1e309",
+      "has_expected": true,
+      "expected": "1e309",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-not-number",
+      "mode": "float",
+      "actual": "YES",
+      "has_expected": true,
+      "expected": "YES",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-count",
+      "mode": "float",
+      "actual": "1.0",
+      "has_expected": true,
+      "expected": "1.0 2.0",
+      "expected_pass": false,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "float-scientific",
+      "mode": "float",
+      "actual": "+1.5e2 -.5",
+      "has_expected": true,
+      "expected": "150 -0.5",
+      "expected_pass": true,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    },
+    {
+      "id": "missing-expected",
+      "mode": "tokens",
+      "actual": "42\n",
+      "has_expected": false,
+      "expected": null,
+      "expected_pass": null,
+      "absolute_epsilon": 1e-06,
+      "relative_epsilon": 1e-06
+    }
+  ],
+  "large_file": {
+    "lines": 100000,
+    "minimum_bytes": 5242880,
+    "long_line_characters": 200000,
+    "generate_only_inside_candidate": true
+  }
+}

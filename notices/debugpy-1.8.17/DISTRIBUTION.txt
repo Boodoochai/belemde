@@ -1,0 +1,1 @@
+Unmodified Python/source files from the pinned universal debugpy wheel. Optional native acceleration and attach/inject binaries are omitted. Launch uses pure-Python tracing; attach-to-process is not exposed. Vendored PyDev.Debugger source is supplied under its original EPL-1.0 and included notices. GDB is an external user-selected program and is not bundled.

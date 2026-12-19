@@ -1,0 +1,130 @@
+{
+  "session": {
+    "version": 4,
+    "recent": [
+      {
+        "path": "C:\\Review\\closed.py",
+        "taskId": "task-d1775a4c52bf4abb856b9734d020ff3d",
+        "language": "python"
+      }
+    ],
+    "folder": null,
+    "lastLanguage": "python",
+    "tasks": [
+      {
+        "id": "task-ddeb6e2edad54613a0de7b3a2c1e39ed",
+        "name": "",
+        "contest": "",
+        "tests": [
+          {
+            "id": "t-839541f4ccf84ba893697aee45ca5ef1",
+            "name": "Тест 1",
+            "stdin": "",
+            "has_expected": false,
+            "expected": null,
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          }
+        ],
+        "selectedTest": "t-839541f4ccf84ba893697aee45ca5ef1"
+      },
+      {
+        "id": "task-d1775a4c52bf4abb856b9734d020ff3d",
+        "name": "",
+        "contest": "",
+        "tests": [
+          {
+            "id": "t-8aff44ab059443e08fb74dc638187cae",
+            "name": "Тест 1",
+            "stdin": "remembered",
+            "has_expected": false,
+            "expected": null,
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          }
+        ],
+        "selectedTest": "t-8aff44ab059443e08fb74dc638187cae"
+      }
+    ],
+    "workspace": {
+      "path": null,
+      "hash": "",
+      "dirty": false
+    },
+    "docs": [
+      {
+        "id": "d-6e5de935ab604cc58beb4e7310a75b70",
+        "name": "Безымянный.cpp",
+        "path": null,
+        "text": "",
+        "savedText": "",
+        "hash": "",
+        "language": "cpp",
+        "taskId": "task-ddeb6e2edad54613a0de7b3a2c1e39ed"
+      }
+    ],
+    "activeId": "d-6e5de935ab604cc58beb4e7310a75b70",
+    "settings": {
+      "tools": {
+        "cpp": {
+          "executable": "",
+          "arguments": [
+            "-std=c++20",
+            "-O2",
+            "-Wall",
+            "-Wextra"
+          ]
+        },
+        "python": {
+          "executable": "",
+          "arguments": []
+        }
+      },
+      "theme": "system",
+      "font_size": 14,
+      "pairs": true,
+      "run_ms": 1500,
+      "compile_ms": 30000,
+      "output_bytes": 65536,
+      "absolute_epsilon": 0.000001,
+      "relative_epsilon": 0.000001,
+      "autosave_ms": 2000,
+      "onboarding_complete": false
+    }
+  },
+  "workspace": {
+    "format": "sportide-workspace/2",
+    "tasks": [
+      {
+        "id": "task-ddeb6e2edad54613a0de7b3a2c1e39ed",
+        "name": "",
+        "contest": "",
+        "tests": [
+          {
+            "id": "t-839541f4ccf84ba893697aee45ca5ef1",
+            "name": "Тест 1",
+            "stdin": "",
+            "has_expected": false,
+            "expected": null,
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          }
+        ],
+        "selectedTest": "t-839541f4ccf84ba893697aee45ca5ef1"
+      }
+    ],
+    "docs": [
+      {
+        "id": "d-6e5de935ab604cc58beb4e7310a75b70",
+        "taskId": "task-ddeb6e2edad54613a0de7b3a2c1e39ed",
+        "name": "Безымянный.cpp",
+        "language": "cpp",
+        "text": ""
+      }
+    ],
+    "activeId": "d-6e5de935ab604cc58beb4e7310a75b70"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "packages": [
+    {
+      "name": "autopep8",
+      "version": "2.3.2",
+      "url": "https://files.pythonhosted.org/packages/9e/43/53afb8ba17218f19b77c7834128566c5bbb100a0ad9ba2e8e89d089d7079/autopep8-2.3.2-py2.py3-none-any.whl",
+      "filename": "autopep8-2.3.2-py2.py3-none-any.whl",
+      "sha256": "ce8ad498672c845a0c3de2629c15b635ec2b05ef8177a6e7c91c74f3e9b51128",
+      "license": "MIT",
+      "requires_python": ">=3.9",
+      "requires_dist": [
+        "pycodestyle>=2.12.0",
+        "tomli; python_version < \"3.11\""
+      ],
+      "notice": "notices/formatters/autopep8-2.3.2/LICENSE"
+    },
+    {
+      "name": "pycodestyle",
+      "version": "2.14.0",
+      "url": "https://files.pythonhosted.org/packages/d7/27/a58ddaf8c588a3ef080db9d0b7e0b97215cee3a45df74f3a94dbbf5c893a/pycodestyle-2.14.0-py2.py3-none-any.whl",
+      "filename": "pycodestyle-2.14.0-py2.py3-none-any.whl",
+      "sha256": "dd6bf7cb4ee77f8e016f9c8e74a35ddd9f67e1d5fd4184d86c3b98e07099f42d",
+      "license": "MIT",
+      "requires_python": ">=3.9",
+      "requires_dist": null,
+      "notice": "notices/formatters/pycodestyle-2.14.0/LICENSE"
+    },
+    {
+      "name": "tomli",
+      "version": "2.5.0",
+      "url": "https://files.pythonhosted.org/packages/60/3f/3e3f8fd0919249b0200c80fbc4f9a1e70be19f9883da71dfb7f8b9ab8aca/tomli-2.5.0-py3-none-any.whl",
+      "filename": "tomli-2.5.0-py3-none-any.whl",
+      "sha256": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b",
+      "license": "MIT",
+      "requires_python": ">=3.8",
+      "requires_dist": null,
+      "notice": "notices/formatters/tomli-2.5.0/LICENSE"
+    }
+  ]
+}

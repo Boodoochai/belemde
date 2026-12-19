@@ -1,0 +1,233 @@
+{
+  "session": {
+    "version": 3,
+    "tasks": [
+      {
+        "id": "task-a",
+        "name": "A — Сумма чисел",
+        "contest": "",
+        "tests": [
+          {
+            "id": "test-0",
+            "name": "Обычный пример",
+            "stdin": "5\n1 2 3 4 5\n",
+            "has_expected": true,
+            "expected": "15\n",
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          },
+          {
+            "id": "test-1",
+            "name": "Отрицательные числа",
+            "stdin": "3\n-5 2 3\n",
+            "has_expected": true,
+            "expected": "0\n",
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          },
+          {
+            "id": "test-2",
+            "name": "Один элемент",
+            "stdin": "1\n0\n",
+            "has_expected": true,
+            "expected": "0\n",
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          }
+        ],
+        "selectedTest": "test-0"
+      }
+    ],
+    "workspace": {
+      "path": null,
+      "hash": "",
+      "dirty": false
+    },
+    "docs": [
+      {
+        "id": "doc-0",
+        "name": "sum.cpp",
+        "path": null,
+        "text": "#include <iostream>\n\nint main() {\n    std::ios::sync_with_stdio(false);\n    std::cin.tie(nullptr);\n\n    int n;\n    if (!(std::cin >> n)) return 0;\n    long long sum = 0;\n    for (int i = 0; i < n; ++i) {\n        long long x;\n        std::cin >> x;\n        sum += x;\n    }\n    std::cout << sum << '\\n';\n}\n",
+        "savedText": "#include <iostream>\n\nint main() {\n    std::ios::sync_with_stdio(false);\n    std::cin.tie(nullptr);\n\n    int n;\n    if (!(std::cin >> n)) return 0;\n    long long sum = 0;\n    for (int i = 0; i < n; ++i) {\n        long long x;\n        std::cin >> x;\n        sum += x;\n    }\n    std::cout << sum << '\\n';\n}\n",
+        "hash": "",
+        "language": "cpp",
+        "taskId": "task-a"
+      },
+      {
+        "id": "doc-1",
+        "name": "sum.py",
+        "path": null,
+        "text": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    if not data:\n        return\n    n = data[0]\n    print(sum(data[1:1 + n]))\n\nif __name__ == \"__main__\":\n    solve()\n",
+        "savedText": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    if not data:\n        return\n    n = data[0]\n    print(sum(data[1:1 + n]))\n\nif __name__ == \"__main__\":\n    solve()\n",
+        "hash": "",
+        "language": "python",
+        "taskId": "task-a"
+      }
+    ],
+    "activeId": "doc-0",
+    "settings": {
+      "tools": {
+        "cpp": {
+          "executable": "",
+          "arguments": [
+            "-std=c++20",
+            "-O2",
+            "-Wall",
+            "-Wextra"
+          ]
+        },
+        "python": {
+          "executable": "",
+          "arguments": []
+        }
+      },
+      "theme": "system",
+      "font_size": 14,
+      "pairs": true,
+      "run_ms": 1500,
+      "compile_ms": 30000,
+      "output_bytes": 65536,
+      "absolute_epsilon": 0.000001,
+      "relative_epsilon": 0.000001,
+      "autosave_ms": 2000,
+      "onboarding_complete": false
+    }
+  },
+  "workspace": {
+    "format": "sportide-workspace/1",
+    "tasks": [
+      {
+        "id": "task-a",
+        "name": "A — Сумма чисел",
+        "contest": "",
+        "tests": [
+          {
+            "id": "test-0",
+            "name": "Обычный пример",
+            "stdin": "5\n1 2 3 4 5\n",
+            "has_expected": true,
+            "expected": "15\n",
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          },
+          {
+            "id": "test-1",
+            "name": "Отрицательные числа",
+            "stdin": "3\n-5 2 3\n",
+            "has_expected": true,
+            "expected": "0\n",
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          },
+          {
+            "id": "test-2",
+            "name": "Один элемент",
+            "stdin": "1\n0\n",
+            "has_expected": true,
+            "expected": "0\n",
+            "checker": "tokens",
+            "enabled": true,
+            "notes": ""
+          }
+        ],
+        "selectedTest": "test-0"
+      }
+    ],
+    "docs": [
+      {
+        "id": "doc-0",
+        "taskId": "task-a",
+        "name": "sum.cpp",
+        "language": "cpp",
+        "text": "#include <iostream>\n\nint main() {\n    std::ios::sync_with_stdio(false);\n    std::cin.tie(nullptr);\n\n    int n;\n    if (!(std::cin >> n)) return 0;\n    long long sum = 0;\n    for (int i = 0; i < n; ++i) {\n        long long x;\n        std::cin >> x;\n        sum += x;\n    }\n    std::cout << sum << '\\n';\n}\n"
+      },
+      {
+        "id": "doc-1",
+        "taskId": "task-a",
+        "name": "sum.py",
+        "language": "python",
+        "text": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    if not data:\n        return\n    n = data[0]\n    print(sum(data[1:1 + n]))\n\nif __name__ == \"__main__\":\n    solve()\n"
+      }
+    ],
+    "activeId": "doc-0"
+  },
+  "legacy": {
+    "version": 2,
+    "settings": {
+      "tools": {
+        "cpp": {
+          "executable": "",
+          "arguments": [
+            "-std=c++20",
+            "-O2",
+            "-Wall",
+            "-Wextra"
+          ]
+        },
+        "python": {
+          "executable": "",
+          "arguments": []
+        }
+      },
+      "theme": "system",
+      "font_size": 14,
+      "pairs": true,
+      "run_ms": 1500,
+      "compile_ms": 30000,
+      "output_bytes": 65536,
+      "absolute_epsilon": 0.000001,
+      "relative_epsilon": 0.000001,
+      "autosave_ms": 2000,
+      "onboarding_complete": false
+    },
+    "activeId": "doc-0",
+    "docs": [
+      {
+        "id": "doc-0",
+        "name": "sum.cpp",
+        "path": null,
+        "text": "#include <iostream>\n\nint main() {\n    std::ios::sync_with_stdio(false);\n    std::cin.tie(nullptr);\n\n    int n;\n    if (!(std::cin >> n)) return 0;\n    long long sum = 0;\n    for (int i = 0; i < n; ++i) {\n        long long x;\n        std::cin >> x;\n        sum += x;\n    }\n    std::cout << sum << '\\n';\n}\n",
+        "savedText": "#include <iostream>\n\nint main() {\n    std::ios::sync_with_stdio(false);\n    std::cin.tie(nullptr);\n\n    int n;\n    if (!(std::cin >> n)) return 0;\n    long long sum = 0;\n    for (int i = 0; i < n; ++i) {\n        long long x;\n        std::cin >> x;\n        sum += x;\n    }\n    std::cout << sum << '\\n';\n}\n",
+        "hash": "",
+        "language": "cpp",
+        "tests": [
+          {
+            "id": "legacy-0",
+            "name": "Test",
+            "stdin": "0",
+            "has_expected": false,
+            "expected": null,
+            "checker": "tokens"
+          }
+        ],
+        "selectedTest": "legacy-0"
+      },
+      {
+        "id": "doc-1",
+        "name": "sum.py",
+        "path": null,
+        "text": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    if not data:\n        return\n    n = data[0]\n    print(sum(data[1:1 + n]))\n\nif __name__ == \"__main__\":\n    solve()\n",
+        "savedText": "import sys\n\ndef solve():\n    data = list(map(int, sys.stdin.buffer.read().split()))\n    if not data:\n        return\n    n = data[0]\n    print(sum(data[1:1 + n]))\n\nif __name__ == \"__main__\":\n    solve()\n",
+        "hash": "",
+        "language": "python",
+        "tests": [
+          {
+            "id": "legacy-1",
+            "name": "Test",
+            "stdin": "1",
+            "has_expected": false,
+            "expected": null,
+            "checker": "tokens"
+          }
+        ],
+        "selectedTest": "legacy-1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+Sport IDE 0.3.0 MVP
+
+This application includes third-party software. The complete license texts and
+copyright notices are provided in the notices/ directory of this distribution.
+The Windows MVP dependency inventory is included as dependencies.csv; it distinguishes
+runtime, build-time and external tools. Framework notices do not license the
+application's independent code or grant rights to third-party trademarks.
+
+Tauri: MIT OR Apache-2.0. CodeMirror and its included editor packages: MIT.
+Rust standard library and linked crates: see individual notices.
+Microsoft WebView2 Runtime is an external Windows dependency under Microsoft's
+own terms. It is not included in the portable archive. The user-run installer
+can download its official bootstrapper when needed.
+
+Compilers/interpreters for user solutions, Windows system fonts and Windows SDK
+are not bundled. This MVP does not include a full commercial-release legal
+approval for every possible distribution channel or operating system.
+
+The source baseline is the project's C03 laboratory prototype. Its prepared
+third-party notices are retained; product changes do not remove their terms.
+
+The final NSIS installer uses the zlib compressor/stub. NSIS COPYING and the
+MIT/Apache notices for its Tauri utility plugin are included under notices/installer/.
+Historical extra notices from C03 may be retained; dependencies.csv identifies
+the current Windows build. Optional lockfile packages for other OSes are not
+represented as components of this Windows package.
+
+Sport IDE 0.5 adds local clangd 23.1.0, official Pyright 1.1.414 and Node.js 24.15.0.
+See notices/languages/ and language-tools/manifest.json for exact versions,
+verified upstream archive hashes, full upstream notices and conservative gRPC
+build-dependency notices. Pyright vendor modules were enumerated from its actual
+shipped source maps; their pinned notices are retained separately. Typeshed's
+upstream license remains in the distribution. The rejected basedpyright 1.40.2
+and its restricted experimental core-js dependency are NOT part of this product.
+The frontend additionally uses @codemirror/lsp-client (MIT), @codemirror/lint
+(MIT), marked (MIT) and vscode-languageserver-protocol with its notices.
+The language tools are separate unmodified executables (Pyright development
+source maps omitted); no compiler/interpreter for user solutions is bundled.
+
+Sport IDE 0.6 adds pure-Python formatting modules: autopep8 2.3.2, pycodestyle
+2.14.0 and tomli 2.5.0, all under MIT. Their actual wheel licenses and metadata
+are retained in notices/formatters. The application runs them with the user's
+selected Python interpreter; no Python runtime or pip installation is bundled.
+Pinned PyPI wheel hashes are recorded in language-tools/formatters.json.
+
+Sport IDE 0.16 adds debugpy 1.8.17, MIT, as separate unmodified Python source.
+Its vendored PyDev.Debugger and embedded modules also carry EPL-1.0, PSF/Python
+historical licenses, Apache-2.0, MIT and BSD notices: retain the complete
+notices/debugpy-1.8.17/LICENSE and ThirdPartyNotices.txt. The corresponding
+unmodified source is provided in language-tools/windows-x64/debugger/debugpy/.
+Optional native acceleration and attach/inject binaries are omitted. The pinned
+wheel SHA256 and omitted files are listed in language-tools/debuggers.json.
+GDB is an external user-selected executable; it is not included or linked into
+Sport IDE. No attach-to-process feature is supplied. Retaining notices and source
+is required; this inventory is not a legal commercial-release sign-off.
+
+belemde 0.22 adds KaTeX (MIT) for local MathML rendering. The KaTeX font
+files are not included in the application. WinHTTP is provided by Windows.

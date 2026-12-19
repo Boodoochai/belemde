@@ -1,0 +1,200 @@
+/* One primary action, quiet context, and the same focus treatment in every workflow. */
+.example-undo-notice {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 11px;
+  color: var(--muted);
+  padding: 2px 0 7px;
+}
+.run-group {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+  gap: 2px;
+}
+.run-group .run-button {
+  border-radius: 6px 0 0 6px;
+}
+.run-menu > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 100%;
+  min-height: 32px;
+  border-radius: 0 6px 6px 0;
+  color: var(--on-accent);
+  background: var(--accent);
+}
+.run-menu > summary:hover,
+.run-menu[open] > summary {
+  background: var(--accent-hover);
+}
+.menu-separator {
+  height: 1px;
+  background: var(--border);
+  margin: 5px 8px;
+}
+.menu-body button {
+  min-height: 32px;
+}
+.menu-body button:focus-visible {
+  outline-offset: -3px;
+  background: var(--surface-2);
+}
+.code-column {
+  position: relative;
+}
+.start-hint {
+  position: absolute;
+  bottom: 15px;
+  left: 68px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 11px;
+  background: var(--surface);
+  padding: 8px 0;
+  flex-wrap: wrap;
+}
+.start-hint > span {
+  margin-right: auto;
+}
+.start-hint kbd {
+  color: var(--text);
+}
+.start-hint .text-button {
+  font-size: 11px;
+}
+.start-hint .icon-button {
+  width: 24px;
+  height: 24px;
+}
+.sample-heading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.sample-heading > .icon-button {
+  margin-left: auto;
+}
+.sample-heading #test-selector {
+  flex: 1;
+  max-width: none;
+  flex-wrap: nowrap;
+  max-height: none;
+  overflow-x: auto;
+  padding: 2px 0 5px;
+  gap: 3px;
+}
+.sample-heading .case-item {
+  flex-shrink: 0;
+}
+.sample-heading .case-button {
+  height: 28px;
+  min-width: 28px;
+  font-size: 12px;
+}
+.sample-heading .case-remove {
+  width: 15px;
+  height: 28px;
+  opacity: 0;
+}
+.sample-heading .case-item:hover .case-remove,
+.sample-heading .case-item:focus-within .case-remove {
+  opacity: 1;
+}
+.check-panel > .field-heading {
+  min-height: 25px;
+}
+.check-panel .compare-button {
+  margin: 0;
+  font-size: 11px;
+}
+.check-panel .test-data {
+  padding-top: 7px;
+}
+.task-filter {
+  width: min(210px, 100%);
+  min-height: 32px;
+  padding: 6px 9px;
+  font-size: 12px;
+  background: var(--surface);
+}
+.task-row:focus-within {
+  background: var(--surface-2);
+}
+.palette-empty {
+  padding: 16px 24px;
+  color: var(--muted);
+}
+.palette-hint {
+  display: flex;
+  gap: 18px;
+  padding: 10px 20px;
+  font-size: 10px;
+  color: var(--muted);
+  background: var(--surface-2);
+}
+#palette-results button[aria-selected="true"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.tool-card {
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  padding: 14px 0;
+  margin: 0;
+}
+.tool-card-heading {
+  margin-bottom: 10px;
+}
+@media (max-width: 1000px) {
+  .start-hint {
+    gap: 9px;
+    left: 50px;
+  }
+  .task-filter {
+    width: 140px;
+  }
+}
+@media print {
+  .start-hint,
+  .debug-panel {
+    display: none !important;
+  }
+}
+
+.run-group {
+  height: 34px;
+}
+.run-group .run-button {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.run-menu > summary {
+  height: 34px;
+  min-height: 34px;
+  padding: 0;
+}
+.run-group:has(.is-stop) .run-menu > summary {
+  background: var(--surface-2);
+  color: var(--muted);
+}
+
+.contest-conflicts form { padding: 0 16px; }
+.contest-conflict-file { border-block-end: 1px solid var(--border); }
+.contest-conflict-file summary { cursor: pointer; padding: 10px 0; }
+.contest-conflict-file summary span { margin-inline-start: 10px; }
+.contest-conflict-sides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding-bottom: 12px; }
+.contest-conflict-sides h3 { font-size: inherit; margin-block: 0 6px; }
+.contest-conflict-code { max-height: 32vh; overflow: auto; margin: 0 0 8px; padding: 8px; background: var(--surface-2); border: 1px solid var(--border); }
+.contest-conflict-sides button[aria-pressed="true"] { outline: 1px solid var(--accent); color: var(--accent); }

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "q4",
+    "label": "Qwen 0.5B · Q4",
+    "description": "Меньше места на диске и оперативной памяти",
+    "directory": "0.5b-v1",
+    "model": "Qwen2.5-Coder-0.5B-Q4_K_M.gguf",
+    "model_bytes": 397805344,
+    "left": 800,
+    "right": 400,
+    "tag": "v0.40.6",
+    "name": "belemde-qwen-0.5b-windows-x64.zip",
+    "bytes": 406085048,
+    "sha256": "4fcfa3bf14857865ce1285986238e1e46fc3e37ad9283576036e3f21641a0589"
+  },
+  {
+    "id": "q8",
+    "label": "Qwen 0.5B · Q8",
+    "description": "Больше полезных подсказок в замерах belemde",
+    "directory": "0.5b-q8-v1",
+    "model": "Qwen2.5-Coder-0.5B-Q8_0.gguf",
+    "model_bytes": 531065632,
+    "model_sha256": "41ab6bd6592c37d84a99a234de34f0eda126b9ec5ebedf0503c6643c12a16a56",
+    "source": "https://huggingface.co/featherless-ai-quants/unsloth-Qwen2.5-Coder-0.5B-GGUF/resolve/796134badcb6e3b937babf13f58a8160f0d912b4/unsloth-Qwen2.5-Coder-0.5B-Q8_0.gguf",
+    "left": 800,
+    "right": 120,
+    "long_left": 380,
+    "recommended": true,
+    "tag": "v0.40.11",
+    "name": "belemde-qwen-0.5b-q8-windows-x64.zip",
+    "bytes": 539345152,
+    "sha256": "1ea2e1209ce1bbcc65357f35e4fe448340c82a7465a1da7fd3e814c2f10505ac"
+  }
+]

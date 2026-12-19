@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Local Sport IDE window; no filesystem/shell/network plugin permissions",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

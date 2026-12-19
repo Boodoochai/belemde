@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "belemde для Codeforces и AtCoder",
+  "version": "1.6.0",
+  "minimum_chrome_version": "120",
+  "description": "Импорт задач, отправка решений и монитор Codeforces в belemde. Поддерживает AtCoder.",
+  "permissions": ["activeTab", "scripting", "storage", "offscreen", "alarms"],
+  "background": {"service_worker": "background.js"},
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "https://codeforces.com/*",
+    "https://www.codeforces.com/*",
+    "https://espresso.codeforces.com/*",
+    "https://sta.codeforces.com/*",
+    "https://assets.codeforces.com/*",
+    "https://atcoder.jp/*",
+    "https://img.atcoder.jp/*",
+    "https://upload.wikimedia.org/*"
+  ],
+  "icons": {"128": "icon.png"},
+  "action": {"default_popup": "popup.html", "default_title": "Импорт в belemde", "default_icon": "icon.png"}
+}

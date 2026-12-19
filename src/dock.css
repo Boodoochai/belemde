@@ -1,0 +1,172 @@
+#app { container-type: inline-size; }
+#app-layout {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+#main-surface {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+#work-body {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  position: relative;
+}
+#work-body > :is(.workspace, .contest-screen) { grid-area: 1 / 1; }
+.workspace {
+  position: relative;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  min-width: 0;
+  padding: 0;
+}
+#panel-dock:not(:has(> dialog[open])),
+#panel-dock > dialog[open]:has(~ dialog[open]) { display: none; }
+#panel-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 19;
+  background: color-mix(in srgb, var(--text) 12%, transparent);
+}
+#panel-dock {
+  position: absolute;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  inset: 52px 12px auto auto;
+  width: min(620px, calc(100% - 24px));
+  max-height: calc(100% - 64px);
+}
+#panel-dock[data-presentation="form"],
+#panel-dock[data-presentation="palette"] {
+  left: 50%;
+  right: auto;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  width: min(540px, calc(100% - 24px));
+  max-height: calc(100% - 24px);
+}
+#panel-dock[data-presentation="form"]:has(:is(.import-dialog, .templates-dialog, .text-dialog, .contest-conflicts, .snippets-dialog)[open]) {
+  width: min(820px, calc(100% - 24px));
+}
+#panel-dock[data-presentation="palette"] {
+  --palette-top: clamp(12px, 12dvh, 94px);
+  top: var(--palette-top);
+  transform: translateX(-50%);
+  width: min(590px, calc(100% - 24px));
+  max-height: calc(100% - var(--palette-top) - 12px);
+}
+#panel-dock[data-presentation="browse"]:has(:is(.contest-statement-dialog,.peek-dialog)[open]) {
+  width: min(760px, calc(100% - 24px));
+}
+#panel-dock[data-presentation="compact"] {
+  --panel-width: min(380px, calc(100% - 16px));
+  --panel-offset: clamp(8px, var(--panel-anchor-y, 12px), max(8px, calc(100% - 220px)));
+  width: var(--panel-width);
+  left: clamp(8px, var(--panel-anchor-x, 12px), calc(100% - var(--panel-width) - 8px));
+  top: var(--panel-offset);
+  right: auto;
+  max-height: calc(100% - var(--panel-offset) - 8px);
+}
+#panel-dock[data-presentation="compact"][data-anchor-above] {
+  top: auto;
+  bottom: var(--panel-offset);
+}
+#panel-dock[data-presentation="settings"] {
+  inset: 0;
+  width: auto;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+#panel-dock > dialog[open] {
+  position: static;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  flex: 1;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  overflow: auto;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+#panel-dock[data-presentation="settings"] #settings-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 860px;
+  height: 100%;
+  min-height: 0;
+  margin: 0 auto;
+}
+#panel-dock[data-presentation="settings"] > dialog[open] { height: 100%; overflow: hidden; }
+#settings-form > :not([data-settings-page]) { flex: none; }
+#panel-dock #settings-form > [data-settings-page] { flex: 1; min-height: 0; padding-block-start: 12px; overflow: auto; }
+#panel-dock #settings-form .settings-tabs { margin-top: 6px; }
+#panel-dock .settings-tabs button { min-height: 36px; white-space: nowrap; }
+#panel-dock .dialog-top {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 12px 18px;
+  gap: 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+#panel-dock .dialog-top h2 { margin: 0; font-size: 17px; letter-spacing: -.02em; overflow-wrap: anywhere; }
+#panel-dock .dialog-top > .icon-button { margin-inline-start: auto; flex: none; color: var(--muted); }
+#panel-dock .dialog-bottom {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  padding: 10px 18px;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+}
+#panel-dock :is([data-settings-page], #palette-results, .simple-form) { min-height: 0; max-height: none; }
+#panel-dock #palette-dialog[open] { display: flex; flex-direction: column; overflow: hidden; padding: 0; }
+#panel-dock .palette-input { flex: none; padding: 12px 16px; border-bottom: 1px solid var(--border); color: var(--muted); }
+#panel-dock .palette-input input { font-size: 15px; min-width: 0; color: var(--text); }
+#panel-dock #palette-results { overflow: auto; overscroll-behavior: contain; padding: 5px 7px; }
+#palette-results:empty { display: none; }
+#palette-results .command-group-label { padding: 9px 10px 4px; font-weight: 600; }
+#palette-results .command-group button { min-height: 34px; border-radius: 5px; padding: 6px 10px; gap: 8px; }
+#palette-results .command-group + .command-group { margin-top: 4px; }
+#palette-results .command-reason { max-width: 48%; font-size: 11px; text-align: right; }
+#panel-dock .palette-close { width: 32px; padding: 0; justify-content: center; color: var(--muted); }
+#panel-dock .palette-hint { flex: none; align-items: center; justify-content: flex-end; gap: 10px; flex-wrap: wrap; padding: 7px 14px; border-top: 1px solid var(--border); font-size: 11px; }
+.palette-hint kbd { font: inherit; }
+#panel-dock dialog { overscroll-behavior: contain; scrollbar-gutter: auto; }
+@container (max-width: 540px) {
+  #panel-dock[data-presentation="browse"] { inset: auto 6px 6px; width: auto; max-height: calc(100% - 54px); }
+  #panel-dock .dialog-top, #panel-dock .dialog-bottom { padding: 8px 12px; }
+  #panel-dock .settings-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-height: 360px) {
+  #panel-dock[data-presentation="settings"] > dialog[open] { overflow: auto; }
+  #panel-dock[data-presentation="settings"] #settings-form { display: block; height: auto; }
+}

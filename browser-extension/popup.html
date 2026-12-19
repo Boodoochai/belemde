@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Импорт в belemde</title>
+<style>
+  body { width: 290px; margin: 16px; font: 14px/1.5 system-ui; color-scheme: light dark; }
+  button { padding: 6px 12px; font: inherit; }
+  input { width: 6em; font: inherit; }
+  p { overflow-wrap: anywhere; }
+</style>
+<button id="import" type="button">Импортировать в belemde</button>
+<p id="status" role="status">Открой задачу или список задач раунда Codeforces.</p>
+<details id="connection-details">
+  <summary>Связь с IDE</summary>
+  <p id="connection-status" role="status">Введите код из belemde для фоновой отправки.</p>
+  <form id="connection-form">
+    <label>Код <input id="connection-code" style="width:100%" required pattern="[a-fA-F0-9]{32}" maxlength="32" autocomplete="off" spellcheck="false"></label>
+    <button type="submit">Подключить</button>
+  </form>
+  <button type="button" id="connection-forget" hidden>Отвязать расширение</button>
+</details>
+<details>
+  <summary>Порт приёмника</summary>
+  <label>Порт belemde <input id="port" type="number" min="1024" max="65535" value="27121"></label>
+</details>
+<script src="figures.js"></script>
+<script src="popup.js"></script>
+</html>

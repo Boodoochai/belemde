@@ -1,0 +1,61 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "belemde",
+  "mainBinaryName": "belemde",
+  "version": "0.40.23",
+  "identifier": "org.sportide.source",
+  "build": {
+    "frontendDist": "../dist",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; frame-src 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "belemde",
+    "shortDescription": "Минималистичная IDE для спортивного программирования",
+    "longDescription": "Редактор C++ и Python с локальными тестами, сравнением ответов и безопасным восстановлением сессии.",
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../notices/": "notices/",
+      "../browser-extension/": "browser-extension/",
+      "../docs/INSTALL.md": "INSTALL.md",
+      "../THIRD_PARTY_NOTICES.txt": "THIRD_PARTY_NOTICES.txt",
+      "../dependencies.csv": "dependencies.csv",
+      "../language-tools/windows-x64/": "language-tools/windows-x64/",
+      "../language-tools/manifest.json": "language-tools/manifest.json",
+      "../language-tools/formatters.json": "language-tools/formatters.json",
+      "../language-tools/debuggers.json": "language-tools/debuggers.json"
+    },
+    "useLocalToolsDir": true,
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": false
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "Russian",
+          "English"
+        ],
+        "displayLanguageSelector": false,
+        "compression": "zlib",
+        "startMenuFolder": "belemde",
+        "headerImage": "icons/installer-header.bmp",
+        "sidebarImage": "icons/installer-sidebar.bmp",
+        "installerIcon": "icons/icon.ico"
+      },
+      "minimumWebview2Version": "110.0.1531.0"
+    }
+  }
+}

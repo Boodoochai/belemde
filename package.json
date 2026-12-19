@@ -1,0 +1,37 @@
+{
+  "name": "belemde",
+  "version": "0.40.23",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "6.20.0",
+    "@codemirror/commands": "6.8.1",
+    "@codemirror/lang-cpp": "6.0.3",
+    "@codemirror/lang-python": "6.2.1",
+    "@codemirror/language": "6.11.3",
+    "@codemirror/lint": "6.8.5",
+    "@codemirror/lsp-client": "6.3.0",
+    "@codemirror/search": "6.5.11",
+    "@codemirror/state": "6.5.2",
+    "@codemirror/view": "6.38.6",
+    "@lezer/highlight": "1.2.5",
+    "@tauri-apps/api": "2.12.4",
+    "katex": "0.19.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.4",
+    "happy-dom": "21.0.4",
+    "typescript": "5.9.3",
+    "vite": "7.1.12"
+  },
+  "overrides": {
+    "@codemirror/state": "$@codemirror/state",
+    "@codemirror/view": "$@codemirror/view"
+  }
+}
