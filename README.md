@@ -10,6 +10,16 @@
 [Скачать готовый выпуск для Windows](https://github.com/Boodoochai/belemde-releases/releases/latest) ·
 [Руководство](docs/INSTALL.md) · [Тесты и стресс-тесты](docs/WORKBENCH.md)
 
+## Интерфейс
+
+![Слева открыт редактор C++, справа видны пять пройденных тестов и вывод программы](docs/screenshots/editor-tests.png)
+
+*Редактор C++ и результаты пяти тестов.*
+
+![В редакторе выделена точка останова, справа показаны значения переменных и выражений](docs/screenshots/debugger.png)
+
+*Отладчик на точке останова с переменными и наблюдениями.*
+
 ## Сборка под Windows x64
 
 Понадобятся Node.js 24, Python 3, Rust 1.90 с целью `x86_64-pc-windows-msvc`,
